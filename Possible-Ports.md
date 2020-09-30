@@ -24,7 +24,7 @@ https://github.com/jatinchowdhury18/modal-waterbottles
 https://github.com/ffAudio/Frequalizer
 
 #### visualizer, can go fullscreen, renders at 60fps
-https://github.com/once-returner/signalizer
+https://github.com/once-returner/signalizer  
 http://www.jthorborg.com/index.html?ipage=signalizer
 
 # Possible "more of the same" but perhaps useful projects
