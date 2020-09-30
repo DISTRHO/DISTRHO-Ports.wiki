@@ -12,12 +12,43 @@ Thank you  -  falkTX
 
 # Real nice to have
 
+#### beats & drums
+https://github.com/tomto66/Topiary-Beatz
+
 # Seem good enough? we should try and verify
 
-##### Graphic EQ (similar to x42-eq and eq10q, so perhaps not the most useful)
+#### Graphic EQ (similar to x42-eq and eq10q, so perhaps not the most useful)
 https://github.com/ffAudio/Frequalizer
 
 # Possible "more of the same" but perhaps useful projects
 
-##### envelope-filter/autowah
+#### envelope-filter/autowah
 https://github.com/kcuric/sweeper
+
+
+# plugins that probably won't have an LV2 target until JUCE officially supports it (dump from milkii)
+
+    https://git.iem.at/audioplugins/IEMPluginSuite
+    https://github.com/FigBug/VirtualAnalog
+    https://github.com/danielrothmann/Roth-AIR - multiband processing
+    https://github.com/fedden/juceSynths
+    https://github.com/theaudioprogrammer/juceSynthFramework
+    https://github.com/juandagilc/Audio-Effects
+    https://github.com/christophhart/HISE/issues/75 - sample based instruments
+    https://github.com/getdunne/VanillaJuce
+    https://github.com/buosseph/JuceEqualizer
+    https://github.com/p-i-/Piano
+    https://github.com/jatinchowdhury18/MasterEars
+    https://github.com/jatinchowdhury18/NewMixer
+    https://github.com/jatinchowdhury18/Bad-Circuit-Modelling
+    https://github.com/jatinchowdhury18/CHOW
+    https://github.com/jatinchowdhury18/ShiftyLoop
+    https://github.com/jatinchowdhury18/modal-waterbottles
+    https://github.com/jatinchowdhury18/KlonCentaur
+    https://github.com/webprofusion/OpenAudio
+    https://github.com/sbadon122/ATLAS-06-Synthesizer
+    https://github.com/chikashimiyama/WaveSetWizard
+    https://github.com/AustrianAudio/AmbiCreator
+    https://github.com/AustrianAudio/PolarDesigner
+    https://github.com/ffont/FreesoundSimpleSampler
+
