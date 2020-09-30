@@ -10,6 +10,6 @@ Try to provide a description or note about the plugin, not just list raw URLs.
 Thank you  -  falkTX
 
 
-### Graphic EQ (similar to x42-eq and eq10q, so perhaps not the most useful)
+##### Graphic EQ (similar to x42-eq and eq10q, so perhaps not the most useful)
 https://github.com/ffAudio/Frequalizer
 
