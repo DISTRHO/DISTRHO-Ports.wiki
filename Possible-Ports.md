@@ -10,6 +10,14 @@ Try to provide a description or note about the plugin, not just list raw URLs.
 Thank you  -  falkTX
 
 
+# Real nice to have
+
+# Seem good enough? we should try and verify
+
 ##### Graphic EQ (similar to x42-eq and eq10q, so perhaps not the most useful)
 https://github.com/ffAudio/Frequalizer
 
+# Possible "more of the same" but perhaps useful projects
+
+##### envelope-filter/autowah
+https://github.com/kcuric/sweeper
