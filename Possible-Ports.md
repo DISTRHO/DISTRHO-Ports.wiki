@@ -15,6 +15,9 @@ Thank you  -  falkTX
 #### beats & drums
 https://github.com/tomto66/Topiary-Beatz
 
+#### "the sound of water in a swinging metal water bottle being tapped is amazing"
+https://github.com/jatinchowdhury18/modal-waterbottles
+
 # Seem good enough? we should try and verify
 
 #### Graphic EQ (similar to x42-eq and eq10q, so perhaps not the most useful)
@@ -43,7 +46,6 @@ https://github.com/kcuric/sweeper
     https://github.com/jatinchowdhury18/Bad-Circuit-Modelling
     https://github.com/jatinchowdhury18/CHOW
     https://github.com/jatinchowdhury18/ShiftyLoop
-    https://github.com/jatinchowdhury18/modal-waterbottles
     https://github.com/jatinchowdhury18/KlonCentaur
     https://github.com/webprofusion/OpenAudio
     https://github.com/sbadon122/ATLAS-06-Synthesizer
