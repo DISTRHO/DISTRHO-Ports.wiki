@@ -34,7 +34,8 @@ Thank you  -- falkTX
 * https://github.com/kcuric/sweeper
 
 
-# Software that probably won't have an LV2 target until JUCE officially supports it (dump from milkii)
+# Software that probably won't have an LV2 target until JUCE officially supports it
+Dump from milkii
 
 * https://git.iem.at/audioplugins/IEMPluginSuite
 * https://github.com/FigBug/VirtualAnalog
