@@ -33,6 +33,8 @@ Thank you  -- falkTX
 ### envelope-filter/autowah
 * https://github.com/kcuric/sweeper
 
+### Distortion
+* https://github.com/elk-community/temper - builds upon traditional waveshaping techniques using modulated filter coefficients to produce a unique phase distortion
 
 # Software that probably won't have an LV2 target until JUCE officially supports it
 Dump from milkii
