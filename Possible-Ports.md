@@ -19,6 +19,9 @@ Thank you  -- falkTX
 "the sound of water in a swinging metal water bottle being tapped is amazing"
 * https://github.com/jatinchowdhury18/modal-waterbottles
 
+Modelled prepared piano.
+* https://github.com/Princeton-CDH/bitKlavier
+
 # Seem good enough? To verify
 
 ### Graphic EQ (similar to x42-eq and eq10q, so perhaps not the most useful)
@@ -37,7 +40,7 @@ Thank you  -- falkTX
 * https://github.com/elk-community/temper - builds upon traditional waveshaping techniques using modulated filter coefficients to produce a unique phase distortion
 
 # Software that probably won't have an LV2 target until JUCE officially supports it
-Dump from milkii
+Dump [from milkii](https://github.com/mxmilkb/carla-modular-synth-tests/wiki/WaitingForJUCE)
 
 * https://git.iem.at/audioplugins/IEMPluginSuite
 * https://github.com/FigBug/VirtualAnalog
