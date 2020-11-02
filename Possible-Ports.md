@@ -22,6 +22,9 @@ Thank you  -- falkTX
 Modelled prepared piano.
 * https://github.com/Princeton-CDH/bitKlavier
 
+### Sampler
+* https://github.com/ffont/FreesoundSimpleSampler - A simple JUCE sampler plugin which demonstrates the use of the freesound-juce API client. The user can create a textual query to Freesound.org and 16 random sounds are loaded in a sampler.
+
 # Seem good enough? To verify
 
 ### Graphic EQ (similar to x42-eq and eq10q, so perhaps not the most useful)
