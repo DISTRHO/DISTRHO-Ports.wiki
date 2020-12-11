@@ -25,9 +25,6 @@ Modelled prepared piano.
 ### Sampler
 * https://github.com/ffont/FreesoundSimpleSampler - A simple JUCE sampler plugin which demonstrates the use of the freesound-juce API client. The user can create a textual query to Freesound.org and 16 random sounds are loaded in a sampler.
 
-### Source separation
-* https://github.com/james34602/SpleeterRT [*](https://github.com/deezer/spleeter/issues/276)
-
 # Seem good enough? To verify
 
 ### Graphic EQ (similar to x42-eq and eq10q, so perhaps not the most useful)
@@ -44,6 +41,12 @@ Modelled prepared piano.
 
 ### Distortion
 * https://github.com/elk-community/temper - builds upon traditional waveshaping techniques using modulated filter coefficients to produce a unique phase distortion
+
+### Source separation
+* https://github.com/james34602/SpleeterRT [*](https://github.com/deezer/spleeter/issues/276)
+
+### Delay
+* https://github.com/Chowdhury-DSP/ChowMatrix - Matrix delay effect
 
 # Software that probably won't have an LV2 target until JUCE officially supports it
 Dump [from milkii](https://github.com/mxmilkb/carla-modular-synth-tests/wiki/WaitingForJUCE)
