@@ -34,6 +34,9 @@ Modelled prepared piano.
 * https://github.com/once-returner/signalizer  
 * http://www.jthorborg.com/index.html?ipage=signalizer
 
+### Sonobus
+* https://github.com/essej/sonobus - real-time network audio streaming collaboration tool
+
 # Possible "more of the same" but perhaps useful projects
 
 ### envelope-filter/autowah
