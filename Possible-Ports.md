@@ -45,6 +45,9 @@ Modelled prepared piano.
 ### Source separation
 * https://github.com/james34602/SpleeterRT [*](https://github.com/deezer/spleeter/issues/276)
 
+### Arp
+* https://github.com/LibreArp/LibreArp [[*](https://gitlab.com/LibreArp/LibreArp/-/issues/18)]
+
 ### Delay
 * https://github.com/Chowdhury-DSP/ChowMatrix - Matrix delay effect
 
