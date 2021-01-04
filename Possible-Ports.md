@@ -25,8 +25,14 @@ Modelled prepared piano.
 ### Sampler
 * https://github.com/ffont/FreesoundSimpleSampler - A simple JUCE sampler plugin which demonstrates the use of the freesound-juce API client. The user can create a textual query to Freesound.org and 16 random sounds are loaded in a sampler.
 
+### Distortion
+* https://github.com/chikashimiyama/WaveSetWizard - "Waveset distortion was developed for the CDP while composing Tongues of Fire. I defined a waveset as the signal between any pair of zero-crossings. With a simple sine-wave the waveset corresponds to the waveform. But even with a harmonic tone with very strong partials, the waveform may cross the zero more than twice in a complete cycle. In this case the wavesets are shorter than the waveform. With complex signals (e.g. speech) containing noise elements, the definition of the waveset produces many varieties of technically arbitrary, but potentially musically interesting, artefacts. A whole suite of procedures was developed to manipulate wavesets. I have used three at prominent moments in compositions." [[*](http://www.trevorwishart.co.uk/transformation.html)]
+
 ### Various
 * https://github.com/sophiapoirier/destroyfx - http://destroyfx.org/ - dfx plugins
+
+### Ambisonic
+* https://git.iem.at/audioplugins/IEMPluginSuite - Ambisonic production: encoders, reverbs, dynamics including limiter and multi-band compression, rotators, and decoders for both headphones and arbitrary loudspeaker layouts, and many more
 
 # Seem good enough? To verify
 
@@ -40,9 +46,15 @@ Modelled prepared piano.
 ### Sonobus
 * https://github.com/essej/sonobus - real-time network audio streaming collaboration tool
 
-# Possible "more of the same" but perhaps useful projects
+### Synth
+* https://github.com/FigBug/VirtualAnalog
+* https://github.com/p-i-/Piano - Smith & Jaffe's Extended Karplus Strong algorithm
 
-### envelope-filter/autowah
+## FX
+* https://github.com/danielrothmann/Roth-AIR - multiband compression and gentle saturation of the highs
+
+# Possible "more of the same" but perhaps useful projects
+### Envelope-filter/autowah
 * https://github.com/kcuric/sweeper
 
 ### Distortion
@@ -57,32 +69,28 @@ Modelled prepared piano.
 ### Delay
 * https://github.com/Chowdhury-DSP/ChowMatrix - Matrix delay effect
 
-# Software that probably won't have an LV2 target until JUCE officially supports it
+### EQ
+* https://github.com/buosseph/JuceEqualizer
+
+### Synth
+* https://github.com/sbadon122/ATLAS-06-Synthesizer - subtractive software synthesizer built using JUCE framework, inspired by 80s synths and its signal flow is a mix of a Roland Juno-06 and Roland Juno-106. Installer included with repo.
+* https://github.com/fedden/juceSynths - JUCE synthesisers utilising the Maximilian library
+* https://github.com/theaudioprogrammer/juceSynthFramework
+* https://github.com/getdunne/VanillaJuce
+
+# Other
 Dump [from milkii](https://github.com/mxmilkb/carla-modular-synth-tests/wiki/WaitingForJUCE)
 
-* https://git.iem.at/audioplugins/IEMPluginSuite
-* https://github.com/FigBug/VirtualAnalog
-* https://github.com/danielrothmann/Roth-AIR - multiband processing
-* https://github.com/fedden/juceSynths
-* https://github.com/theaudioprogrammer/juceSynthFramework
-* https://github.com/juandagilc/Audio-Effects
+* https://github.com/juandagilc/Audio-Effects - implemented from the explanations in the book "Audio Effects: Theory, Implementation and Application"
 * https://github.com/christophhart/HISE/issues/75 - sample based instruments
-* https://github.com/getdunne/VanillaJuce
-* https://github.com/buosseph/JuceEqualizer
-* https://github.com/p-i-/Piano
-* https://github.com/jatinchowdhury18/MasterEars
-* https://github.com/jatinchowdhury18/NewMixer
-* https://github.com/jatinchowdhury18/Bad-Circuit-Modelling
-* https://github.com/jatinchowdhury18/CHOW
-* https://github.com/jatinchowdhury18/ShiftyLoop
-* https://github.com/jatinchowdhury18/KlonCentaur
+* https://github.com/AustrianAudio/AmbiCreator - record first-order Ambisonics material by using two OC818 microphones stacked on top of each other
+* https://github.com/AustrianAudio/PolarDesigner - control the polar pattern of your OC818 microphone in up to five frequency bands
+* https://github.com/jatinchowdhury18/KlonCentaur - emulation of the Klon Centaur guitar pedal using RNNs, Wave Digital Filters, and more
+* https://github.com/jatinchowdhury18/Bad-Circuit-Modelling - models of non-ideal circuits
+* https://github.com/jatinchowdhury18/ShiftyLoop - dynamic looping tool
+* https://github.com/jatinchowdhury18/MasterEars - listening test app for mixing/mastering engineers
+* https://github.com/jatinchowdhury18/NewMixer - unique and revolutionary audio mixing tool
 * https://github.com/webprofusion/OpenAudio
-* https://github.com/sbadon122/ATLAS-06-Synthesizer
-* https://github.com/chikashimiyama/WaveSetWizard
-* https://github.com/AustrianAudio/AmbiCreator
-* https://github.com/AustrianAudio/PolarDesigner
-* https://github.com/ffont/FreesoundSimpleSampler
 
 # LV2 features not yet in JUCE 
-
 * https://github.com/juce-framework/JUCE/issues/664 - Support for JACK/LV2 CV port metadata
