@@ -31,6 +31,9 @@ Modelled prepared piano.
 ### Various
 * https://github.com/sophiapoirier/destroyfx - http://destroyfx.org/ - dfx plugins
 
+### MIDI
+* https://github.com/nberr/jackel - midi application to help users quickly translate notes to negative harmony
+
 ### Ambisonic
 * https://git.iem.at/audioplugins/IEMPluginSuite - Ambisonic production: encoders, reverbs, dynamics including limiter and multi-band compression, rotators, and decoders for both headphones and arbitrary loudspeaker layouts, and many more
 
