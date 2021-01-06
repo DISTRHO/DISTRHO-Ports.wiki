@@ -31,6 +31,8 @@ Modelled prepared piano.
 
 ### Various
 * https://github.com/sophiapoirier/destroyfx - http://destroyfx.org/ - dfx plugins
+* [AnarchyEffects](https://web.archive.org/web/20170614065431/http://anarchysoundsoftware.co.uk/anarchysoundsoftware/?page_id=7)
+* [AnarchyRhythms](https://web.archive.org/web/20170606014540/http://anarchysoundsoftware.co.uk/anarchysoundsoftware/?page_id=45)
 
 ### MIDI
 * https://github.com/nberr/jackel - midi application to help users quickly translate notes to negative harmony
