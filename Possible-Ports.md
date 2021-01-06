@@ -97,3 +97,6 @@ Dump [from milkii](https://github.com/mxmilkb/carla-modular-synth-tests/wiki/Wai
 
 # LV2 features not yet in JUCE 
 * https://github.com/juce-framework/JUCE/issues/664 - Support for JACK/LV2 CV port metadata
+
+# PipeWire features not yet in JUCE
+* https://github.com/filmstro/filmstro_ffmpeg - by Daniel Walz / Filmstro Ltd. Published under the BSD License (3 clause)This is a module to read video files and play/display it using the JUCE framework. The audio will be available as a juce::AudioSource and can be processed through a regular processing chain.
