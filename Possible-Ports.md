@@ -27,6 +27,7 @@ Modelled prepared piano.
 
 ### Distortion
 * https://github.com/chikashimiyama/WaveSetWizard - "Waveset distortion was developed for the CDP while composing Tongues of Fire. I defined a waveset as the signal between any pair of zero-crossings. With a simple sine-wave the waveset corresponds to the waveform. But even with a harmonic tone with very strong partials, the waveform may cross the zero more than twice in a complete cycle. In this case the wavesets are shorter than the waveform. With complex signals (e.g. speech) containing noise elements, the definition of the waveset produces many varieties of technically arbitrary, but potentially musically interesting, artefacts. A whole suite of procedures was developed to manipulate wavesets. I have used three at prominent moments in compositions." [[*](http://www.trevorwishart.co.uk/transformation.html)]
+* https://github.com/igorski/transformant - stereo formant filter effect, driven by oscillators and obliterated to gravel through bit crushing or wave shaping.
 
 ### Various
 * https://github.com/sophiapoirier/destroyfx - http://destroyfx.org/ - dfx plugins
