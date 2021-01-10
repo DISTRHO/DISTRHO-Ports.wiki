@@ -55,6 +55,7 @@ Modelled prepared piano.
 ### Synth
 * https://github.com/FigBug/VirtualAnalog
 * https://github.com/p-i-/Piano - Smith & Jaffe's Extended Karplus Strong algorithm
+* https://gitlab.com/NaN9/geohead - Making noise with the goniometric Circle
 
 ## FX
 * https://github.com/danielrothmann/Roth-AIR - multiband compression and gentle saturation of the highs
