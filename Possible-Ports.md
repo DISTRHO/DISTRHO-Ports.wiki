@@ -30,6 +30,7 @@ Modelled prepared piano.
 
 ### MIDI
 * https://github.com/nberr/jackel - midi application to help users quickly translate notes to negative harmony
+* https://github.com/sandy999999/sandys_rhythm_generator -  MIDI Euclidean Rhythm Generator
 
 ### Ambisonic
 * https://git.iem.at/audioplugins/IEMPluginSuite - Ambisonic production: encoders, reverbs, dynamics including limiter and multi-band compression, rotators, and decoders for both headphones and arbitrary loudspeaker layouts, and many more
