@@ -48,11 +48,12 @@ Modelled prepared piano.
 * https://github.com/essej/sonobus - real-time network audio streaming collaboration tool
 
 ### Synth
+* https://github.com/tparker48/sherpa-synthesizer - generates unique wave forms using images of terrain.
 * https://github.com/FigBug/VirtualAnalog
 * https://github.com/p-i-/Piano - Smith & Jaffe's Extended Karplus Strong algorithm
 * https://gitlab.com/NaN9/geohead - Making noise with the goniometric Circle
 
-## FX
+### FX
 * https://github.com/danielrothmann/Roth-AIR - multiband compression and gentle saturation of the highs
 
 # Possible "more of the same" but perhaps useful projects
