@@ -28,6 +28,9 @@ Modelled prepared piano.
 ### Distortion
 * https://github.com/chikashimiyama/WaveSetWizard - "Waveset distortion was developed for the CDP while composing Tongues of Fire. I defined a waveset as the signal between any pair of zero-crossings. With a simple sine-wave the waveset corresponds to the waveform. But even with a harmonic tone with very strong partials, the waveform may cross the zero more than twice in a complete cycle. In this case the wavesets are shorter than the waveform. With complex signals (e.g. speech) containing noise elements, the definition of the waveset produces many varieties of technically arbitrary, but potentially musically interesting, artefacts. A whole suite of procedures was developed to manipulate wavesets. I have used three at prominent moments in compositions." [[*](http://www.trevorwishart.co.uk/transformation.html)]
 
+### Delay
+* https://github.com/qbroquetas/IV-XDelay - delay VST plugin modelled after a renowned vintage tape recorder
+
 ### MIDI
 * https://github.com/nberr/jackel - midi application to help users quickly translate notes to negative harmony
 * https://github.com/sandy999999/sandys_rhythm_generator -  MIDI Euclidean Rhythm Generator
