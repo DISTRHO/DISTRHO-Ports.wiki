@@ -101,6 +101,10 @@ Dump [from milkii](https://github.com/mxmilkb/carla-modular-synth-tests/wiki/Wai
 * https://github.com/jatinchowdhury18/NewMixer - unique and revolutionary audio mixing tool
 * https://github.com/webprofusion/OpenAudio
 
+# JUCE extras
+* https://github.com/christofmuc/juce-utils - C++ classes that can maybe help you
+* https://github.com/christofmuc/juce-widgets - An unsorted bunch of useful widgets build for the JUCE cross-platform library
+
 # LV2 features not yet in JUCE 
 * https://github.com/juce-framework/JUCE/issues/664 - Support for JACK/LV2 CV port metadata
 
