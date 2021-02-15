@@ -67,6 +67,9 @@ Modelled prepared piano.
 ### Envelope-filter/autowah
 * https://github.com/kcuric/sweeper
 
+### Chorus
+* https://github.com/walkerdavis/OceanPlugIns-AnemoneChorus - A Side-Chaining, Envelope-Following Chorus VST3 plug-in built using the JUCE Framework
+
 ### Distortion
 * https://github.com/elk-community/temper - builds upon traditional waveshaping techniques using modulated filter coefficients to produce a unique phase distortion
 
