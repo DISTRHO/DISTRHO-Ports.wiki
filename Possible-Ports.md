@@ -62,6 +62,7 @@ Modelled prepared piano.
 
 ### FX
 * https://github.com/danielrothmann/Roth-AIR - multiband compression and gentle saturation of the highs
+* https://github.com/maxwellmattryan/rotor - Modern ring modulation plugin (VST3 and AU). 
 
 # Possible "more of the same" but perhaps useful projects
 ### Envelope-filter/autowah
