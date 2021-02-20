@@ -68,6 +68,7 @@ Modelled prepared piano.
 # Possible "more of the same" but perhaps useful projects
 ### Envelope-filter/autowah
 * https://github.com/kcuric/sweeper
+* https://github.com/KottV/SimpleSide -Simplified volume curve LFO utility by Armando Montanez updated to recent JUCE.
 
 ### Chorus
 * https://github.com/walkerdavis/OceanPlugIns-AnemoneChorus - A Side-Chaining, Envelope-Following Chorus VST3 plug-in built using the JUCE Framework
