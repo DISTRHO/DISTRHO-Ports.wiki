@@ -115,6 +115,7 @@ Dump [from milkii](https://github.com/mxmilkb/carla-modular-synth-tests/wiki/Wai
 # JUCE extras
 * https://github.com/christofmuc/juce-utils - C++ classes that can maybe help you
 * https://github.com/christofmuc/juce-widgets - An unsorted bunch of useful widgets build for the JUCE cross-platform library
+* https://github.com/jcredland/juce-toys - Debugging utilities in a JUCE Module, plus NatVis and LLDB customizations
 * https://github.com/vinniefalco/DSPFilters
 
 # LV2 features not yet in JUCE 
