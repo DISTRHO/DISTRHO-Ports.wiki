@@ -22,6 +22,9 @@ Thank you  -- falkTX
 Modelled prepared piano.
 * https://github.com/Princeton-CDH/bitKlavier
 
+### Instrument
+* https://github.com/lukemcraig/DAFx19-Gamelanizer - A Real-Time Audio Effect Plug-In Inspired by the Processes of Traditional Indonesian Gamelan Music
+
 ### Sampler
 * https://github.com/ffont/FreesoundSimpleSampler - A simple JUCE sampler plugin which demonstrates the use of the freesound-juce API client. The user can create a textual query to Freesound.org and 16 random sounds are loaded in a sampler.
 * https://github.com/aframires/FreesoundUploader -  A JUCE based plugin and audio application for uploading sounds to Freesound.org without opening a web browser, which can be ran as a plugin in a Digital Audio Workstation. 
