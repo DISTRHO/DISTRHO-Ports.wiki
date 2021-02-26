@@ -73,9 +73,10 @@ Modelled prepared piano.
 * https://github.com/GuitarML/SmartGuitarPedal
 
 # Possible "more of the same" but perhaps useful projects
-### Envelope-filter/autowah
-* https://github.com/kcuric/sweeper
-* https://github.com/KottV/SimpleSide -Simplified volume curve LFO utility by Armando Montanez updated to recent JUCE.
+### Filters
+* https://github.com/kcuric/sweeper - envelope-filter/autowah
+* https://github.com/KottV/SimpleSide - Simplified volume curve LFO utility by Armando Montanez
+* https://github.com/silver-yar/ap_dynamics - various dynamic range control (compressor, expander, etc.) 
 
 ### Chorus
 * https://github.com/walkerdavis/OceanPlugIns-AnemoneChorus - A Side-Chaining, Envelope-Following Chorus VST3 plug-in built using the JUCE Framework
@@ -116,6 +117,7 @@ Dump [from milkii](https://github.com/mxmilkb/carla-modular-synth-tests/wiki/Wai
 * https://github.com/webprofusion/OpenAudio
 
 # JUCE extras
+* https://github.com/sudara/pamplejuce - template for creating and building JUCE plugins in 2021.
 * https://github.com/christofmuc/juce-utils - C++ classes that can maybe help you
 * https://github.com/christofmuc/juce-widgets - An unsorted bunch of useful widgets build for the JUCE cross-platform library
 * https://github.com/jcredland/juce-toys - Debugging utilities in a JUCE Module, plus NatVis and LLDB customizations
