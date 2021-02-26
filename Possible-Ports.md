@@ -1,4 +1,4 @@
-This page lists possible projects that could be (im)ported to DISTRHO-Ports.
+This page lists possible projects that could be (im)ported to DISTRHO-Ports as LV2 plugins using [DISTRHO/JUCE](https://github.com/DISTRHO/JUCE/).
 
 Some notes, do not list plugins:
 1. which already exist in some other version (e.g. MVerb)
@@ -117,6 +117,7 @@ Dump [from milkii](https://github.com/mxmilkb/carla-modular-synth-tests/wiki/Wai
 * https://github.com/webprofusion/OpenAudio
 
 # JUCE extras
+* https://github.com/maxwellpollack/juce-plugin-ci - Build cross-platform JUCE audio plugins in the cloud
 * https://github.com/sudara/pamplejuce - template for creating and building JUCE plugins in 2021.
 * https://github.com/christofmuc/juce-utils - C++ classes that can maybe help you
 * https://github.com/christofmuc/juce-widgets - An unsorted bunch of useful widgets build for the JUCE cross-platform library
