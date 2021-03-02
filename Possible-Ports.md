@@ -135,6 +135,7 @@ Dump [from milkii](https://github.com/mxmilkb/carla-modular-synth-tests/wiki/Wai
 
 # Non JUCE
 * https://github.com/sophiapoirier/destroyfx - http://destroyfx.org/ - dfx plugins
+* https://github.com/bdejong/smartelectronix
 * [AnarchyEffects](https://web.archive.org/web/20170614065431/http://anarchysoundsoftware.co.uk/anarchysoundsoftware/?page_id=7)
 * [AnarchyRhythms](https://web.archive.org/web/20170606014540/http://anarchysoundsoftware.co.uk/anarchysoundsoftware/?page_id=45)
 * https://github.com/igorski/transformant - stereo formant filter effect, driven by oscillators and obliterated to gravel through bit crushing or wave shaping.
