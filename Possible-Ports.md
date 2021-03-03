@@ -116,7 +116,6 @@ Dump [from milkii](https://github.com/mxmilkb/carla-modular-synth-tests/wiki/Wai
 * https://github.com/christophhart/HISE/issues/75 - sample based instruments
 * https://github.com/AustrianAudio/AmbiCreator - record first-order Ambisonics material by using two OC818 microphones stacked on top of each other
 * https://github.com/AustrianAudio/PolarDesigner - control the polar pattern of your OC818 microphone in up to five frequency bands
-* https://github.com/jatinchowdhury18/KlonCentaur - emulation of the Klon Centaur guitar pedal using RNNs, Wave Digital Filters, and more
 * https://github.com/jatinchowdhury18/Bad-Circuit-Modelling - models of non-ideal circuits
 * https://github.com/jatinchowdhury18/ShiftyLoop - dynamic looping tool
 * https://github.com/jatinchowdhury18/MasterEars - listening test app for mixing/mastering engineers
