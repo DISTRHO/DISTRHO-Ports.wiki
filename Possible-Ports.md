@@ -38,7 +38,7 @@ Modelled prepared piano.
 * https://github.com/qbroquetas/IV-XDelay - delay VST plugin modelled after a renowned vintage tape recorder
 
 ### MIDI
-* https://github.com/nberr/jackel - midi application to help users quickly translate notes to negative harmony
+* https://github.com/nberr/jackel - MIDI application to help users quickly translate notes to negative harmony
 * https://github.com/sandy999999/sandys_rhythm_generator - MIDI Euclidean Rhythm Generator
 
 ### Ambisonic
@@ -74,7 +74,7 @@ Modelled prepared piano.
 * https://github.com/GuitarML/SmartGuitarAmp - uses neural network models to emulate real world hardware.
 * https://github.com/GuitarML/SmartGuitarPedal
 
-# Possible "more of the same" but perhaps useful projects
+# Possible "more of the same" but perhaps useful
 ### Filters
 * https://github.com/kcuric/sweeper - envelope-filter/autowah
 * https://github.com/KottV/SimpleSide - Simplified volume curve LFO utility by Armando Montanez
@@ -104,6 +104,9 @@ Modelled prepared piano.
 * https://github.com/theaudioprogrammer/juceSynthFramework
 * https://github.com/getdunne/VanillaJuce
 
+### Sampler
+* https://github.com/nberr/circada - circular buffering sampler
+
 # Other
 Dump [from milkii](https://github.com/mxmilkb/carla-modular-synth-tests/wiki/WaitingForJUCE)
 
@@ -121,6 +124,7 @@ Dump [from milkii](https://github.com/mxmilkb/carla-modular-synth-tests/wiki/Wai
 # JUCE extras
 * https://github.com/maxwellpollack/juce-plugin-ci - Build cross-platform JUCE audio plugins in the cloud
 * https://github.com/sudara/pamplejuce - template for creating and building JUCE plugins in 2021.
+* https://github.com/nberr/juce-template - Template for JUCE plugins
 * https://github.com/christofmuc/juce-utils - C++ classes that can maybe help you
 * https://github.com/christofmuc/juce-widgets - An unsorted bunch of useful widgets build for the JUCE cross-platform library
 * https://github.com/jcredland/juce-toys - Debugging utilities in a JUCE Module, plus NatVis and LLDB customizations
