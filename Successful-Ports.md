@@ -1,6 +1,6 @@
 A list of JUCE plugins that have successfully been ported to using [DISTRHO/JUCE](https://github.com/DISTRHO/JUCE/) so they can target [LV2](https://github.com/lv2/lv2/wiki).
 
-See also [Possible Ports](https://github.com/DISTRHO/DISTRHO-Ports/wiki/Possible-Ports)
+See also [Possible Ports](https://github.com/DISTRHO/DISTRHO-Ports/wiki/Possible-Ports).
 
 # Using current DISTRO/JUCE
 * https://github.com/Chowdhury-DSP/CHOW - A maximally truculent distortion effect
