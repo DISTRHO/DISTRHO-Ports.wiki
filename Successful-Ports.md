@@ -1,7 +1,22 @@
 A list of JUCE plugins that have successfully been ported to using [DISTRHO/JUCE](https://github.com/DISTRHO/JUCE/) so they can target [LV2](https://github.com/lv2/lv2/wiki).
 
-* https://distrho.sourceforge.io/ports.php / https://github.com/DISTRHO/DISTRHO-Ports - many plugins
+See also [Possible Ports](https://github.com/DISTRHO/DISTRHO-Ports/wiki/Possible-Ports)
+
+# Using current DISTRO/JUCE
 * https://github.com/Chowdhury-DSP/CHOW - A maximally truculent distortion effect
   * https://github.com/DISTRHO/DISTRHO-Ports/tree/master/ports/chow
 * https://github.com/mtytel/vital - Spectral warping wavetable synth 
   * https://github.com/DISTRHO/DISTRHO-Ports/tree/master/ports/vitalium
+* https://github.com/jatinchowdhury18/AnalogTapeModel - Physical modelling signal processing for analog tape recording 
+* https://github.com/Chowdhury-DSP/ChowMatrix - infinitely growable tree of delay lines, each with individual controls for feedback, panning, distortion, and more
+* https://github.com/jatinchowdhury18/KlonCentaur - digital model of the Klon Centaur guitar pedal using techniques including nodal analysis, wave digital filters and recurrent neural networks
+
+# Using legacy DISTRO/JUCE
+* https://distrho.sourceforge.io/ports.php / https://github.com/DISTRHO/DISTRHO-Ports - many plugins
+
+# On-going ports
+* https://github.com/izzyreal/vmpc-juce/issues/19
+* https://github.com/surge-synthesizer/surge/issues/2392
+* https://github.com/mzuther/Squeezer/issues/12
+
+#
