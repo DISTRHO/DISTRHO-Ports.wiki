@@ -129,6 +129,7 @@ Dump [from milkii](https://github.com/mxmilkb/carla-modular-synth-tests/wiki/Wai
 * https://github.com/maxwellpollack/juce-plugin-ci - Build cross-platform JUCE audio plugins in the cloud
 * https://github.com/sudara/pamplejuce - template for creating and building JUCE plugins in 2021.
 * https://github.com/nberr/juce-template - Template for JUCE plugins
+* https://github.com/Chowdhury-DSP/JUCEPluginTemplate -template code for building a Chowdhury DSP audio plugin
 * https://github.com/christofmuc/juce-utils - C++ classes that can maybe help you
 * https://github.com/christofmuc/juce-widgets - An unsorted bunch of useful widgets build for the JUCE cross-platform library
 * https://github.com/jcredland/juce-toys - Debugging utilities in a JUCE Module, plus NatVis and LLDB customizations
