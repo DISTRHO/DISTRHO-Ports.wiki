@@ -64,6 +64,7 @@ Modelled prepared piano.
 * https://github.com/FigBug/VirtualAnalog
 * https://github.com/p-i-/Piano - Smith & Jaffe's Extended Karplus Strong algorithm
 * https://gitlab.com/NaN9/geohead - Making noise with the goniometric Circle
+* https://github.com/bipolaraudio/FM-BISON - Hybrid FM synthesis engine for VST & (future) embedded use 
 
 ### FX
 * https://github.com/maxwellpollack/repitch - -a MIDI-controlled harmonizer audio plugin
