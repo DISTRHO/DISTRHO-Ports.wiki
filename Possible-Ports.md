@@ -74,6 +74,7 @@ Modelled prepared piano.
 ### Neural net
 * https://github.com/GuitarML/SmartGuitarAmp - uses neural network models to emulate real world hardware.
 * https://github.com/GuitarML/SmartGuitarPedal
+* https://github.com/jatinchowdhury18/RTNeural-example - An example project for RTNeural
 
 # Possible "more of the same" but perhaps useful
 ### Filters
@@ -121,6 +122,9 @@ Dump [from milkii](https://github.com/mxmilkb/carla-modular-synth-tests/wiki/Wai
 * https://github.com/jatinchowdhury18/MasterEars - listening test app for mixing/mastering engineers
 * https://github.com/jatinchowdhury18/NewMixer - unique and revolutionary audio mixing tool
 * https://github.com/webprofusion/OpenAudio
+
+# Possible hosts
+* https://github.com/OpenShot/libopenshot-audio -high-quality editing and playback of audio
 
 # JUCE extras
 * https://github.com/maxwellpollack/juce-plugin-ci - Build cross-platform JUCE audio plugins in the cloud
