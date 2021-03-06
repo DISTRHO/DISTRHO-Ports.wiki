@@ -1,4 +1,4 @@
-This page lists possible projects that could be (im)ported to DISTRHO-Ports as LV2 plugins using [DISTRHO/JUCE](https://github.com/DISTRHO/JUCE/).
+This page lists possible projects that could be (im)ported to DISTRHO-Ports as LV2 plugins using [DISTRHO/JUCE](https://github.com/DISTRHO/JUCE/). See also [[Successful Ports]]
 
 Some notes, do not list plugins:
 1. which already exist in some other version (e.g. MVerb)
@@ -135,13 +135,14 @@ Dump [from milkii](https://github.com/mxmilkb/carla-modular-synth-tests/wiki/Wai
 * https://github.com/jcredland/juce-toys - Debugging utilities in a JUCE Module, plus NatVis and LLDB customizations
 * https://github.com/vinniefalco/DSPFilters
 * https://github.com/maxwellpollack/soulpatch-input-example - a simple JUCE console application which *should* load a SOUL Patch and send it input events
+* https://github.com/olilarkin/juce_faustllvm - JUCE Module for the libfaust JIT compiler
 
 # LV2 features not yet in JUCE 
 * https://github.com/juce-framework/JUCE/issues/664 - Support for JACK/LV2 CV port metadata
 
 # PipeWire features not yet in JUCE
 * https://github.com/filmstro/filmstro_ffmpeg - by Daniel Walz / Filmstro Ltd. Published under the BSD License (3 clause)This is a module to read video files and play/display it using the JUCE framework. The audio will be available as a juce::AudioSource and can be processed through a regular processing chain.
-
+* https://github.com/olilarkin/juce_faustllvm - JUCE Module for the libfaust JIT compiler 
 # Non JUCE
 * https://github.com/sophiapoirier/destroyfx - http://destroyfx.org/ - dfx plugins
 * https://github.com/bdejong/smartelectronix
