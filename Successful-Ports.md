@@ -19,5 +19,4 @@ See also [Possible Ports](https://github.com/DISTRHO/DISTRHO-Ports/wiki/Possible
 * https://github.com/izzyreal/vmpc-juce/issues/19
 * https://github.com/surge-synthesizer/surge/issues/2392
 * https://github.com/mzuther/Squeezer/issues/12 - would need new port 'masking' extension
-
-#
+* https://github.com/jpcima/DISTRHO-Ports/commit/85913c94b5d2ad1694806e0766c9495b84573744 - SwankyAmp
