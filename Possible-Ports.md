@@ -121,6 +121,7 @@ Dump [from milkii](https://github.com/mxmilkb/carla-modular-synth-tests/wiki/Wai
 * https://github.com/jatinchowdhury18/MasterEars - listening test app for mixing/mastering engineers
 * https://github.com/jatinchowdhury18/NewMixer - unique and revolutionary audio mixing tool
 * https://github.com/webprofusion/OpenAudio
+* https://github.com/RomanKubiak/Twonk
 
 # Possible hosts
 * https://github.com/OpenShot/libopenshot-audio -high-quality editing and playback of audio
