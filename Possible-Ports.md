@@ -82,6 +82,7 @@ Modelled prepared piano.
 * https://github.com/kcuric/sweeper - envelope-filter/autowah
 * https://github.com/KottV/SimpleSide - Simplified volume curve LFO utility by Armando Montanez
 * https://github.com/silver-yar/ap_dynamics - various dynamic range control (compressor, expander, etc.) 
+* https://github.com/unevens/Curvessor - implements a dynamic range processor in which the response curve of each channel is an automatable spline
 
 ### Chorus
 * https://github.com/walkerdavis/OceanPlugIns-AnemoneChorus - A Side-Chaining, Envelope-Following Chorus VST3 plug-in built using the JUCE Framework
