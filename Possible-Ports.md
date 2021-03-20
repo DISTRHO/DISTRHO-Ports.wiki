@@ -125,8 +125,9 @@ Dump [from milkii](https://github.com/mxmilkb/carla-modular-synth-tests/wiki/Wai
 * https://github.com/webprofusion/OpenAudio
 * https://github.com/RomanKubiak/Twonk
 
-# Possible hosts
-* https://github.com/OpenShot/libopenshot-audio -high-quality editing and playback of audio
+# Possible hosts (using jlv2?)
+* https://github.com/lvtk/jlv2 - LV2 Plugin Hosting for JUCE, provides a LV2PluginFormat
+* https://github.com/OpenShot/libopenshot-audio - high-quality editing and playback of audio
 
 # JUCE extras
 * https://github.com/maxwellpollack/juce-plugin-ci - Build cross-platform JUCE audio plugins in the cloud
