@@ -99,6 +99,9 @@ Modelled prepared piano.
 ### Delay
 * https://github.com/Chowdhury-DSP/ChowMatrix - Matrix delay effect
 
+### Reverb
+* https://github.com/erictarrbelmont/MoorerVerb
+
 ### EQ
 * https://github.com/buosseph/JuceEqualizer
 
