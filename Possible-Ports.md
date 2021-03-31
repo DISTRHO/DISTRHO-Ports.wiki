@@ -145,6 +145,7 @@ Dump [from milkii](https://github.com/mxmilkb/carla-modular-synth-tests/wiki/Wai
 * https://github.com/vinniefalco/DSPFilters
 * https://github.com/maxwellpollack/soulpatch-input-example - a simple JUCE console application which *should* load a SOUL Patch and send it input events
 * https://github.com/olilarkin/juce_faustllvm - JUCE Module for the libfaust JIT compiler
+* https://github.com/cpr2323/juce_serialport - Access hardware serial ports or USB virtual serial ports 
 
 # LV2 features not yet in JUCE 
 * https://github.com/juce-framework/JUCE/issues/664 - Support for JACK/LV2 CV port metadata
