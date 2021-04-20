@@ -44,11 +44,10 @@ Modelled prepared piano.
 ### Ambisonic
 * https://git.iem.at/audioplugins/IEMPluginSuite - Ambisonic production: encoders, reverbs, dynamics including limiter and multi-band compression, rotators, and decoders for both headphones and arbitrary loudspeaker layouts, and many more
 
-### Development
-* https://github.com/AndrewJJ/DSP-Testbench - A DSP Testbench for users of the JUCE framework 
+### Synth
+* https://github.com/vitling/crypt - software synthesiser plugin designed for creating spacious cold hyper-unisoned synth sounds
 
 # Seem good enough? To verify
-
 ### Graphic EQ (similar to x42-eq and eq10q, so perhaps not the most useful)
 * https://github.com/ffAudio/Frequalizer
 
@@ -133,6 +132,7 @@ Dump [from milkii](https://github.com/mxmilkb/carla-modular-synth-tests/wiki/Wai
 * https://github.com/OpenShot/libopenshot-audio - high-quality editing and playback of audio
 
 # JUCE extras
+* https://github.com/AndrewJJ/DSP-Testbench - A DSP Testbench for users of the JUCE framework 
 * https://github.com/maxwellpollack/juce-plugin-ci - Build cross-platform JUCE audio plugins in the cloud
 * https://github.com/sudara/pamplejuce - template for creating and building JUCE plugins in 2021.
 * https://github.com/nberr/juce-template - Template for JUCE plugins
