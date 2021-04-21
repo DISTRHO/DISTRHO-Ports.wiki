@@ -65,6 +65,7 @@ Modelled prepared piano.
 * https://gitlab.com/NaN9/geohead - Making noise with the goniometric Circle
 * https://github.com/bipolaraudio/FM-BISON - Hybrid FM synthesis engine for VST & (future) embedded use 
 * https://github.com/RichardYang40148/Neural_Wavetable_Synthesizer -wavetable synthesizer using neural networks 
+* https://github.com/vitling/Particles -  Experimental physical-modelling arpeggiator and synth
 
 ### FX
 * https://github.com/maxwellpollack/repitch - -a MIDI-controlled harmonizer audio plugin
