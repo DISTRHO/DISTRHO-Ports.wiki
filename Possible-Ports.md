@@ -89,6 +89,7 @@ Modelled prepared piano.
 
 ### Distortion
 * https://github.com/elk-community/temper - builds upon traditional waveshaping techniques using modulated filter coefficients to produce a unique phase distortion
+* https://github.com/rarar/RararBitCrusher - custom BitCrusher plugin in JUCE 
 
 ### Source separation
 * https://github.com/james34602/SpleeterRT [*](https://github.com/deezer/spleeter/issues/276)
