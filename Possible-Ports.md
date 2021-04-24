@@ -134,6 +134,8 @@ Dump [from milkii](https://github.com/mxmilkb/carla-modular-synth-tests/wiki/Wai
 * https://github.com/OpenShot/libopenshot-audio - high-quality editing and playback of audio
 
 # JUCE extras
+* https://github.com/reFX/juce-modules - List of 3rd party JUCE modules 
+* https://github.com/FigBug/Gin - A few extras for juce
 * https://github.com/AndrewJJ/DSP-Testbench - A DSP Testbench for users of the JUCE framework 
 * https://github.com/maxwellpollack/juce-plugin-ci - Build cross-platform JUCE audio plugins in the cloud
 * https://github.com/sudara/pamplejuce - template for creating and building JUCE plugins in 2021.
@@ -145,6 +147,7 @@ Dump [from milkii](https://github.com/mxmilkb/carla-modular-synth-tests/wiki/Wai
 * https://github.com/christofmuc/juce-widgets - An unsorted bunch of useful widgets build for the JUCE cross-platform library
 * https://github.com/jcredland/juce-toys - Debugging utilities in a JUCE Module, plus NatVis and LLDB customizations
 * https://github.com/vinniefalco/DSPFilters
+* https://github.com/benthevining/JuceSynthBase
 * https://github.com/maxwellpollack/soulpatch-input-example - a simple JUCE console application which *should* load a SOUL Patch and send it input events
 * https://github.com/olilarkin/juce_faustllvm - JUCE Module for the libfaust JIT compiler
 * https://github.com/cpr2323/juce_serialport - Access hardware serial ports or USB virtual serial ports 
