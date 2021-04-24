@@ -136,6 +136,7 @@ Dump [from milkii](https://github.com/mxmilkb/carla-modular-synth-tests/wiki/Wai
 # JUCE extras
 * https://github.com/reFX/juce-modules - List of 3rd party JUCE modules 
 * https://github.com/FigBug/Gin - A few extras for juce
+* https://github.com/ImJimmi/JUMP - variety of useful classes and APIs for building audio plugins and other applications
 * https://github.com/AndrewJJ/DSP-Testbench - A DSP Testbench for users of the JUCE framework 
 * https://github.com/maxwellpollack/juce-plugin-ci - Build cross-platform JUCE audio plugins in the cloud
 * https://github.com/sudara/pamplejuce - template for creating and building JUCE plugins in 2021.
@@ -147,12 +148,14 @@ Dump [from milkii](https://github.com/mxmilkb/carla-modular-synth-tests/wiki/Wai
 * https://github.com/christofmuc/juce-widgets - An unsorted bunch of useful widgets build for the JUCE cross-platform library
 * https://github.com/jcredland/juce-toys - Debugging utilities in a JUCE Module, plus NatVis and LLDB customizations
 * https://github.com/vinniefalco/DSPFilters
+* https://github.com/ImJimmi/jj_Synthesis - Synthesis module for JUCE 
 * https://github.com/benthevining/JuceSynthBase
 * https://github.com/maxwellpollack/soulpatch-input-example - a simple JUCE console application which *should* load a SOUL Patch and send it input events
 * https://github.com/olilarkin/juce_faustllvm - JUCE Module for the libfaust JIT compiler
 * https://github.com/cpr2323/juce_serialport - Access hardware serial ports or USB virtual serial ports 
 * https://github.com/ianacaburian/LearnJUCEOpenGL - beginner's reference on animated 2D graphics in JUCE using OpenGL.
 * https://github.com/Celemony/JUCE_ARA - augmented with support for the Celemony ARA API
+* https://github.com/ImJimmi/JML - attempt to create a markup language for designing GUI's in JUCE.
 
 # LV2 features not yet in JUCE 
 * https://github.com/juce-framework/JUCE/issues/664 - Support for JACK/LV2 CV port metadata
