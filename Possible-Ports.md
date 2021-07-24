@@ -112,6 +112,8 @@ Modelled prepared piano.
 * https://github.com/theaudioprogrammer/juceSynthFramework
 * https://github.com/getdunne/VanillaJuce
 * https://github.com/khrykin/BlackBird
+* https://github.com/utokusa/OS-251
+
 ### Sampler
 * https://github.com/nberr/circada - circular buffering sampler
 
