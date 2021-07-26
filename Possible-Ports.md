@@ -118,6 +118,7 @@ Modelled prepared piano.
 * https://github.com/nberr/circada - circular buffering sampler
 
 # Other
+* https://github.com/sellerskyle/audio-effect-suite
 Dump [from milkii](https://github.com/mxmilkb/carla-modular-synth-tests/wiki/WaitingForJUCE)
 
 * https://github.com/juandagilc/Audio-Effects - implemented from the explanations in the book "Audio Effects: Theory, Implementation and Application"
