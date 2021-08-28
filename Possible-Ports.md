@@ -48,6 +48,9 @@ Modelled prepared piano.
 ### Synth
 * https://github.com/vitling/crypt - software synthesiser plugin designed for creating spacious cold hyper-unisoned synth sounds
 
+### Other
+* https://github.com/stefvenmans/Wavy - drag-and-drop modelling arbitrary circuits using Wave Digital Filters [RT-WDF]
+
 # Seem good enough? To verify
 ### Graphic EQ (similar to x42-eq and eq10q, so perhaps not the most useful)
 * https://github.com/ffAudio/Frequalizer
