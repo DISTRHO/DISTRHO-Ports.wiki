@@ -164,6 +164,7 @@ Dump [from milkii](https://github.com/mxmilkb/carla-modular-synth-tests/wiki/Wai
 * https://github.com/ianacaburian/LearnJUCEOpenGL - beginner's reference on animated 2D graphics in JUCE using OpenGL.
 * https://github.com/Celemony/JUCE_ARA - augmented with support for the Celemony ARA API
 * https://github.com/ImJimmi/JML - attempt to create a markup language for designing GUI's in JUCE.
+* https://github.com/ulisesten/JUCE-plugin - Multiformat JUCE audio plugin, included LV2(linux format) 
 * https://github.com/bepzi/elysium - work-in-progress JUCE app, powered by Rust. It can be used as a standalone application or as an LV2 plugin. Developed on Linux, and tested in Ardour and Carla.
 
 # LV2 features not yet in JUCE 
