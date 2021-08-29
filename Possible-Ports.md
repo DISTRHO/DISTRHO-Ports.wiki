@@ -136,6 +136,8 @@ Dump [from milkii](https://github.com/mxmilkb/carla-modular-synth-tests/wiki/Wai
 * https://github.com/jatinchowdhury18/NewMixer - unique and revolutionary audio mixing tool
 * https://github.com/webprofusion/OpenAudio
 * https://github.com/RomanKubiak/Twonk
+* https://github.com/leomccormack/Super-Hearing - Technologies for binaurally reproducing ultrasonic and underwater sound sources, such that they are both audible and localisable by a listener
+
 
 # Possible hosts (using jlv2?)
 * https://github.com/lvtk/jlv2 - LV2 Plugin Hosting for JUCE, provides a LV2PluginFormat
