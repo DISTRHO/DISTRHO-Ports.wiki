@@ -36,6 +36,7 @@ Modelled prepared piano.
 
 ### Delay
 * https://github.com/qbroquetas/IV-XDelay - delay VST plugin modelled after a renowned vintage tape recorder
+* https://github.com/orchidas/GFDN -  Grouped Feedback Delay Networks for Coupled Room Modeling 
 
 ### MIDI
 * https://github.com/nberr/jackel - MIDI application to help users quickly translate notes to negative harmony
