@@ -108,6 +108,7 @@ Modelled prepared piano.
 ### Reverb
 * https://github.com/erictarrbelmont/MoorerVerb
 * https://github.com/stefvenmans/Spazer - capable of creating stereo delay and stereo reverberation
+* https://github.com/szkkng/SimpleReverb
 
 ### EQ
 * https://github.com/buosseph/JuceEqualizer
