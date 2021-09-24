@@ -51,6 +51,7 @@ Modelled prepared piano.
 
 ### Other
 * https://github.com/stefvenmans/Wavy - drag-and-drop modelling arbitrary circuits using Wave Digital Filters [RT-WDF]
+* https://github.com/SMC704/juce-ddsp
 
 # Seem good enough? To verify
 ### Graphic EQ (similar to x42-eq and eq10q, so perhaps not the most useful)
