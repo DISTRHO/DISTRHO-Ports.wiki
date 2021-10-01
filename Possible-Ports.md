@@ -172,6 +172,7 @@ Dump [from milkii](https://github.com/mxmilkb/carla-modular-synth-tests/wiki/Wai
 * https://github.com/ImJimmi/JML - attempt to create a markup language for designing GUI's in JUCE.
 * https://github.com/ulisesten/JUCE-plugin - Multiformat JUCE audio plugin, included LV2(linux format) 
 * https://github.com/bepzi/elysium - work-in-progress JUCE app, powered by Rust. It can be used as a standalone application or as an LV2 plugin. Developed on Linux, and tested in Ardour and Carla.
+* https://github.com/benthevining/Lemons - utilities and building blocks
 
 # LV2 features not yet in JUCE 
 * https://github.com/juce-framework/JUCE/issues/664 - Support for JACK/LV2 CV port metadata
