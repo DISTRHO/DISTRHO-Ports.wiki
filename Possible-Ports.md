@@ -173,6 +173,8 @@ Dump [from milkii](https://github.com/mxmilkb/carla-modular-synth-tests/wiki/Wai
 * https://github.com/ulisesten/JUCE-plugin - Multiformat JUCE audio plugin, included LV2(linux format) 
 * https://github.com/bepzi/elysium - work-in-progress JUCE app, powered by Rust. It can be used as a standalone application or as an LV2 plugin. Developed on Linux, and tested in Ardour and Carla.
 * https://github.com/benthevining/Lemons - utilities and building blocks
+* https://github.com/filmstro/filmstro_ffmpeg - Read/write/display videos into JUCE using ffmpeg 
+* https://github.com/tomduncalf/tomduncalf_juce_web_ui - WIP: helper classes to integrate a web-based UI with a JUCE application
 
 # LV2 features not yet in JUCE 
 * https://github.com/juce-framework/JUCE/issues/664 - Support for JACK/LV2 CV port metadata
