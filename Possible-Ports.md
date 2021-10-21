@@ -153,7 +153,7 @@ Dump [from milkii](https://github.com/mxmilkb/carla-modular-synth-tests/wiki/Wai
 * https://github.com/ImJimmi/JUMP - variety of useful classes and APIs for building audio plugins and other applications
 * https://github.com/AndrewJJ/DSP-Testbench - A DSP Testbench for users of the JUCE framework 
 * https://github.com/maxwellpollack/juce-plugin-ci - Build cross-platform JUCE audio plugins in the cloud
-* https://github.com/sudara/pamplejuce - template for creating and building JUCE plugins in 2021.
+* https://github.com/sudara/pamplejuce - template for creating and building JUCE plugins in 2021
 * https://github.com/nberr/juce-template - Template for JUCE plugins
 * https://github.com/Chowdhury-DSP/JUCEPluginTemplate -template code for building a Chowdhury DSP audio plugin
 * https://github.com/benthevining/new-juce-project-template - template for a new JUCE project
@@ -161,6 +161,7 @@ Dump [from milkii](https://github.com/mxmilkb/carla-modular-synth-tests/wiki/Wai
 * https://github.com/christofmuc/juce-utils - C++ classes that can maybe help you
 * https://github.com/christofmuc/juce-widgets - An unsorted bunch of useful widgets build for the JUCE cross-platform library
 * https://github.com/jcredland/juce-toys - Debugging utilities in a JUCE Module, plus NatVis and LLDB customizations
+* https://github.com/onereddogmedia/streaming_sampler -extension to JUCE's Sampler class which enables disk streaming
 * https://github.com/vinniefalco/DSPFilters
 * https://github.com/ImJimmi/jj_Synthesis - Synthesis module for JUCE 
 * https://github.com/benthevining/JuceSynthBase
