@@ -29,6 +29,7 @@ Modelled prepared piano.
 * https://github.com/ffont/FreesoundSimpleSampler - demonstrates the use of the freesound-juce API client; the user can create a textual query to Freesound.org and 16 random sounds are loaded in a sampler.
 * https://github.com/aframires/FreesoundUploader - for uploading sounds to Freesound.org without opening a web browser
 * https://github.com/NiklasWan/CTAG-JUCE-Sampler - choose between 5 different modes (Chromatic, Minor, Major, Harmonic Minor and Melodic Minor). When one mode is chosen, a sample can only be pitched within a given key
+* https://github.com/szkkng/jg-granular -  Streaming granular made with JUCE & gen~ C++ export
 
 ### Distortion
 * https://github.com/chikashimiyama/WaveSetWizard - "Waveset distortion was developed for the CDP while composing Tongues of Fire. I defined a waveset as the signal between any pair of zero-crossings. With a simple sine-wave the waveset corresponds to the waveform. But even with a harmonic tone with very strong partials, the waveform may cross the zero more than twice in a complete cycle. In this case the wavesets are shorter than the waveform. With complex signals (e.g. speech) containing noise elements, the definition of the waveset produces many varieties of technically arbitrary, but potentially musically interesting, artefacts. A whole suite of procedures was developed to manipulate wavesets. I have used three at prominent moments in compositions." [[*](http://www.trevorwishart.co.uk/transformation.html)]
