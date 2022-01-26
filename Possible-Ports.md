@@ -74,6 +74,7 @@ Modelled prepared piano.
 * https://github.com/bipolaraudio/FM-BISON - Hybrid FM synthesis engine for VST & (future) embedded use 
 * https://github.com/RichardYang40148/Neural_Wavetable_Synthesizer -wavetable synthesizer using neural networks 
 * https://github.com/vitling/Particles -  Experimental physical-modelling arpeggiator and synth
+* https://github.com/Archie3d/aeolus_plugin - fork of Aeolus pipe organ emulator
 
 ### FX
 * https://github.com/maxwellpollack/repitch - -a MIDI-controlled harmonizer audio plugin
