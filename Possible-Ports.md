@@ -85,6 +85,7 @@ Modelled prepared piano.
 * https://github.com/GuitarML/SmartGuitarAmp - uses neural network models to emulate real world hardware.
 * https://github.com/GuitarML/SmartGuitarPedal
 * https://github.com/jatinchowdhury18/RTNeural-example - An example project for RTNeural
+* https://github.com/ncblair/JUCE_Neural_Granulator
 
 # Possible "more of the same" but perhaps useful
 ### Filters
