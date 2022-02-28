@@ -80,6 +80,7 @@ Modelled prepared piano.
 * https://github.com/maxwellpollack/repitch - -a MIDI-controlled harmonizer audio plugin
 * https://github.com/danielrothmann/Roth-AIR - multiband compression and gentle saturation of the highs
 * https://github.com/maxwellmattryan/rotor - Modern ring modulation plugin. 
+* https://github.com/Mrugalla/NEL-19 - a vibrato plugin based on resampling using a feed-forward delay
 
 ### Neural net
 * https://github.com/GuitarML/SmartGuitarAmp - uses neural network models to emulate real world hardware.
