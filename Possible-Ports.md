@@ -82,6 +82,9 @@ Modelled prepared piano.
 * https://github.com/maxwellmattryan/rotor - Modern ring modulation plugin. 
 * https://github.com/Mrugalla/NEL-19 - a vibrato plugin based on resampling using a feed-forward delay
 
+### MIDI
+* https://github.com/vsicurella/everytone-tuner - MIDI microtuning plugin
+
 ### Neural net
 * https://github.com/GuitarML/SmartGuitarAmp - uses neural network models to emulate real world hardware.
 * https://github.com/GuitarML/SmartGuitarPedal
